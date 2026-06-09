@@ -125,4 +125,8 @@ As a Defensive Security Analyst, I have mapped this incident across the \*\*MITR
 &#x20;  ├─ Revoked Local Admin Rights             ├─ SMB Signing Required (Port 445)
 
 &#x20;  └─ PowerShell Constrained Mode            └─ Immutable Backup Arrays (Air-Gapped)
+### 2. Risk & Operational Assessment
+Technical analysis of operational vectors and business impacts:
+* [MITRE ATT&CK Threat Simulation](docs/mitre_attack_matrix.md) — Technical post-mortem tracking a $1.2M ransomware vector.
+* [GRC Enterprise Incident Response Playbook](docs/grc_incident_playbook.md) — RACI matrices, compliance notification workflows, and audit evidence requirements.
 
